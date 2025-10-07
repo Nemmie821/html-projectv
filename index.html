@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>blankpoint admin </title>
+    <link rel="stylesheet" href="style.css"
+</head>
+<body>
+    <div class="container">
+        <h1> admin dashboard</h1>
+
+        <!--participant list-->
+        <div id="--participant list">
+            <h2>participants</h2>
+            <ul id="participants"></ul>
+        </div>
+
+        <!--permission management-->
+        <div id="--permission management">
+            <H2>--permission management</H2>
+            <form id="permission-form">
+                <label for="participant"></label>
+                <select id="participant" name="participant"></select>
+
+                <label for="permission">permission level</label>
+                <select id="permission" name="permission">
+                     <option value="read">read</option>
+                     <option value="write">write</option>
+                     <option value="admin">admin</option> 
+                </select>
+                <button type="submit">update permission</button>   
+            </form>
+        </div>
+
+        <!--activty log-->
+        <div id="activity-log">
+            <h2>activity log</h2>
+            <ul id="log-entries"></ul>
+        </div>
+        <script src="admin.js"></script>
+        <script src="node.js"></script>
+    </div>
+</body>
+</html>
